@@ -218,7 +218,7 @@ function Home() {
         <section className="hero">
           <div className="hero-copy">
             <p className="eyebrow">Brooklyn · Est. 2014</p>
-            <h1>Places that keep their weather.</h1>
+            <h1>A demo website</h1>
             <p className="lede">
               We design rooms, gardens, and identities for people who want a place
               to feel settled — not styled.
